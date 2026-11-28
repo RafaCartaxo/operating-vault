@@ -70,3 +70,7 @@ DEV_READY_FOR_QA para o recorte local de rede/projeto e recuperação sintética
 ## Produção posterior — revisão DEV parcial
 
 Composição de origem e preflight de leitura testados em fixture; BA10/rollback operacional e integração ao fluxo protegido seguem NO-GO, sem `DEV_READY_FOR_QA` global. Os 33 arquivos staging, NXG-036 e BA10 foram conferidos. Ver [[CD-PRODUCAO-POSTERIOR-DEV-RESULTADO]].
+
+## 20/11/2026 — publicação automática: evidência operacional
+
+Execução concentrada no Solucionador: PR49/50/51 integradas, CI44764236119, staging44765108964 e CD44765426852 success. SHA f804aaf6702a00dab522afa88758e2b70e01a8dc e mesma imagem8da0c59…ec3e4bf em ambos ambientes, recibos/atestações e finalização conferidos, health/DB conectados e ausência de pending/active. Inclui7 testes de fingerprint aprovados e revisão QA consultiva da reconciliação intermediária; não declara aprovação funcional integral do pai nem GO de BA10/backup/rollback. Approvals preservados e policies válidas até23/11/2026 23:59:59UTC. [Resultado e evidências](../../../../../../.maestro/nxgest-team/solucionador/RESULTADO-DEPLOY.md).

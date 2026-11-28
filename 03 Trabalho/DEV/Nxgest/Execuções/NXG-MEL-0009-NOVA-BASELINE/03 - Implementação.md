@@ -49,3 +49,7 @@ POST/DELETE de anexos instrumentados parcialmente; provas de cobertura global e 
 ## BA10 — continuidade adicional
 
 12 handlers parcialmente instrumentados, sessão e framing apenas com dublês e journal/barreira em fixture. Suite guardada 36/36; não DEV_READY_FOR_QA. O ACK em memória não é prova operacional e um quadro enviado não é revogado; faltam peer real, reobservação, escritores e integração backup/restore. Ver `.maestro/nxgest-team/CT011-BA10-DEV-RESULTADO.md`.
+
+## 20/11/2026 — publicação automática: evidência operacional
+
+Execução concentrada no Solucionador: PR49/50/51 integradas, CI44764236119, staging44765108964 e CD44765426852 success. SHA f804aaf6702a00dab522afa88758e2b70e01a8dc e mesma imagem8da0c59…ec3e4bf em ambos ambientes, recibos/atestações e finalização conferidos, health/DB conectados e ausência de pending/active. Inclui7 testes de fingerprint aprovados e revisão QA consultiva da reconciliação intermediária; não declara aprovação funcional integral do pai nem GO de BA10/backup/rollback. Approvals preservados e policies válidas até23/11/2026 23:59:59UTC. [Resultado e evidências](../../../../../../.maestro/nxgest-team/solucionador/RESULTADO-DEPLOY.md).
