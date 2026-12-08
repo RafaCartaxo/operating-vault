@@ -1,37 +1,35 @@
 # Operating Vault
 
-Sistema operacional pessoal multi-projeto para organizar QA, DEV, estudos e execução: entrada, boards, dailies, pacotes de trabalho, projetos, arquivo, skills, agentes, templates e validação.
+**Organização de trabalho multi-projeto, documentação e handoff entre QA e desenvolvimento.**
 
-> https://github.com/RafaCartaxo/operating-vault
+Este vault reúne uma estrutura de entrada, planejamento, pacotes de trabalho, templates e instruções de agentes. É uma referência complementar da evolução do meu processo de engenharia.
 
-## O que é
+## Relação com o trabalho atual
 
-Infraestrutura de organização e método de trabalho, não um produto com regra de negócio. Cada produto tem seu próprio contexto e área operacional.
+Hoje, o **Brainwork** organiza contexto e registros por produto; o **Prumo** é a ferramenta local que apoia a operação de QA e automação; o **Maestro** apoia a coordenação dos agentes. O Operating Vault mantém sua estrutura própria de organização multi-projeto.
 
-## Como navegar (sem Obsidian)
+Conheça as apresentações públicas: [Prumo](https://github.com/RafaCartaxo/RafaCartaxo/blob/main/portfolio/prumo.md) · [Brainwork](https://github.com/RafaCartaxo/RafaCartaxo/blob/main/portfolio/brainwork.md).
 
-| Pasta | Função |
-|---|---|
-| `00 Inbox/` | captura temporária |
-| `01 Board/` | visões por projeto |
-| `02 Daily/` | notas diárias |
-| `03 Trabalho/` | pacotes de demanda/execução (fonte dos cards) |
-| `04 Projetos/` | contexto por produto |
-| `05 Arquivo/` | concluídos/arquivados |
-| `Sistema/`, `Skills/`, `Agentes/`, `Templates/`, `scripts/` | regras, modelos e validação |
+## Navegação
 
-> O índice interno ([`00 README.md`](00%20README.md)) usa `[[wikilinks]]` do Obsidian; fora do Obsidian, navegue pela árvore de arquivos. [`Dashboard.md`](Dashboard.md) é a central de trabalho.
+| Área | Responsabilidade |
+| --- | --- |
+| [Entrada](00%20Inbox/) | Captura inicial |
+| [Boards](01%20Board/) | Visões por projeto |
+| [Daily](02%20Daily/) | Registro de trabalho |
+| [Trabalho](03%20Trabalho/) | Pacotes de QA e desenvolvimento |
+| [Projetos](04%20Projetos/) | Contexto de cada iniciativa |
+| [Arquivo](05%20Arquivo/) | Histórico |
+| [Skills](Skills/), [agentes](Agentes/), [templates](Templates/) e [scripts](scripts/) | Procedimentos, modelos e verificações |
 
-## Fluxo QA → DEV (resumo)
+[Índice interno](00%20README.md) · [Dashboard](Dashboard.md)
 
-Entrada → QA (pacote em `03 Trabalho/QA/<projeto>/`) → DEV após `QA_READY_FOR_DEV` → concluído vai para `05 Arquivo/<projeto>/`. Todo artefato nasce de um template em `Templates/`.
+## Fluxo documentado neste vault
 
-## Escopo e limites
+Entrada → preparação de QA → pacote em `03 Trabalho/QA/<projeto>/` → desenvolvimento após `QA_READY_FOR_DEV` → revisão e validação → arquivamento. Os gates e templates devem ser lidos no contexto da demanda.
 
-- Repositório público e operacional; contextos sensíveis de `03 Trabalho/`, `04 Projetos/` e `02 Daily/` não fazem parte da apresentação.
-- Este README é camada de apresentação; não altera o vault existente.
+Os links `[[...]]` são próprios do Obsidian. No GitHub, use os links Markdown desta página e a árvore de arquivos.
 
-## Repositórios relacionados
+## Uso como referência
 
-- Brainwork — sistema de conhecimento e operação de QA, apresentado apenas por casos/versão sanitizada (link direto do vault bruto não incluído, por segurança).
-- https://github.com/RafaCartaxo/nxgest
+Reutilize o método e os modelos com revisão do contexto de destino. A apresentação do portfólio usa exemplos sanitizados; este README não constitui auditoria de todo o histórico do vault. Conteúdo operacional privado de produtos pertence aos respectivos repositórios.
